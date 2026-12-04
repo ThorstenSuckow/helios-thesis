@@ -41,10 +41,10 @@ Each variant is run 10 times per `n` (5 times for the ablation run), with a paus
 
 ```
 # Windows
-.\v5.exe --n 16384 --warmup 1000 --measure 10000 --threads 7
+.\v5_main.exe --n 16384 --warmup 1000 --measure 10000 --threads 7
 
 # macOS
-./v5 --n 112896 --threads 0
+./v5_main --n 112896 --threads 0
 ```
 
 ## Output
